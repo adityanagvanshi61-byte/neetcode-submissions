@@ -270,6 +270,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1096-brace-expansion-ii](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -313,6 +314,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -671,6 +673,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2069-walking-robot-simulation-ii](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/2069-walking-robot-simulation-ii) |
 | [3360-stone-removal-game](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityanagvanshi61-byte/neetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Game Theory
 |  |
 | ------- |
